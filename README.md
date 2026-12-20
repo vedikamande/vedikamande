@@ -1,4 +1,6 @@
-<h1 align="center"> Vedika Mande</h1>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Vedika+Mande" alt="Typing SVG" />
+</h1>
 
 <h3 align="center">MCA Student | Aspiring Full Stack Developer | Cloud Enthusiast</h3>
 
@@ -11,6 +13,7 @@
 ## 🤝 Connect With Me
 
 <p align="left">
+
 <a href="YOUR_PORTFOLIO_LINK">
 <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
 </a>
@@ -26,7 +29,10 @@
 <a href="https://github.com/vedikamande">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 </p>
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -73,3 +79,8 @@
 
 ---
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vedikamande&label=Profile%20Views&color=36BCF7&style=flat" alt="Profile Views"/>
+</p>
+
+<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
