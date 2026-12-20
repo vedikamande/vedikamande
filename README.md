@@ -1,6 +1,4 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Vedika+Mande" alt="Typing SVG" />
-</h1>
+# 👩‍💻 Vedika Mande
 
 <h3 align="center">MCA Student | Aspiring Full Stack Developer | Cloud Enthusiast</h3>
 
@@ -67,20 +65,4 @@
 
 <p>
 <img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-### 🌐 Web Servers & Networking
-
-<p>
-<img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/CLOUDFLARE-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vedikamande&label=Profile%20Views&color=36BCF7&style=flat" alt="Profile Views"/>
-</p>
-
-<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
+<img src="https://img.sh
