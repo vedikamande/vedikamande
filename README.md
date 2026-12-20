@@ -1,4 +1,4 @@
-# 👩‍💻 Vedika Mande
+<h1 align="center">👨‍💻 Vedika Mande</h1>
 
 <h3 align="center">MCA Student | Aspiring Full Stack Developer | Cloud Enthusiast</h3>
 
