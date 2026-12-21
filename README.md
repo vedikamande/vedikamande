@@ -102,51 +102,49 @@ github: vedikamande
 
 ## 📊 GitHub Analytics
 
-<!-- Top: Profile Details and Contribution Graph -->
+<!-- TOP: GitHub Profile Details and Contribution Graph -->
 
 <p align="center">
   <img width="95%"
   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vedikamande&theme=tokyonight"
-  alt="GitHub Profile Details"/>
+  alt="Vedika GitHub Profile Details"/>
 </p>
 
-<!-- Middle: GitHub Stats and Most Used Languages -->
+<!-- MIDDLE: GitHub Stats and Top Languages -->
 
-<table align="center">
+<table align="center" width="95%">
 <tr>
-<td width="55%" align="center">
+<td width="50%" align="center">
 
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vedikamande&theme=tokyonight"
-alt="GitHub Statistics"
-/>
+<img width="100%"
+src="https://github-readme-stats.vercel.app/api?username=vedikamande&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&custom_title=Stats"
+alt="Vedika GitHub Stats"/>
 
 </td>
 
-<td width="45%" align="center">
+<td width="50%" align="center">
 
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vedikamande&theme=tokyonight"
-alt="Most Used Languages"
-/>
+<img width="100%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikamande&layout=donut&langs_count=3&hide_border=true&theme=tokyonight&custom_title=Top%20Languages"
+alt="Vedika Top Languages"/>
 
 </td>
 </tr>
 </table>
 
-<!-- Bottom: Contribution Streak -->
+<!-- BOTTOM: CONTRIBUTION STREAK -->
 
 <p align="center">
   <img width="85%"
   src="https://streak-stats.demolab.com?user=vedikamande&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3&sideLabels=70a5fd&dates=38bdae"
-  alt="GitHub Contribution Streak"/>
+  alt="Vedika GitHub Contribution Streak"/>
 </p>
+
+<!-- CONTRIBUTION SNAKE -->
 
 <p align="center">
   <img
   src="https://raw.githubusercontent.com/vedikamande/vedikamande/output/github-contribution-grid-snake-dark.svg"
   alt="GitHub Contribution Snake"/>
 </p>
-
-
 
