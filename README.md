@@ -86,36 +86,15 @@ LinkedIn: www.linkedin.com/in/vedikamande14
 
 ## 📊 GitHub Analytics
 
-<!-- Top: Profile Details and Contribution Graph -->
-
 <p align="center">
-  <img width="95%"
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vedikamande&theme=tokyonight"
-  alt="GitHub Profile Details"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vedikamande&theme=tokyonight" />
 </p>
 
-<!-- Middle: GitHub Stats and Most Used Languages -->
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vedikamande&theme=tokyonight" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vedikamande&theme=tokyonight" />
+</p>
 
-<table align="center">
-<tr>
-<td width="55%" align="center">
-
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vedikamande&theme=tokyonight"
-alt="GitHub Statistics"
-/>
-
-</td>
-
-<td width="45%" align="center">
-
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vedikamande&theme=tokyonight"
-alt="Most Used Languages"
-/>
-
-</td>
-</tr>
-</table>
-
-
+<p align="center">
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=vedikamande&theme=tokyonight&hide_border=true" />
+</p>
