@@ -102,44 +102,45 @@ github: vedikamande
 
 ## 📊 GitHub Analytics
 
-<!-- TOP: GitHub Profile Details and Contribution Graph -->
+<!-- Top: Profile Details and Contribution Graph -->
 
 <p align="center">
   <img width="95%"
   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vedikamande&theme=tokyonight"
-  alt="Vedika GitHub Profile Details"/>
+  alt="GitHub Profile Details"/>
 </p>
 
-<!-- MIDDLE: GitHub Stats and Top Languages -->
+<!-- Middle: GitHub Stats and Most Used Languages -->
 
-<table align="center" width="95%">
+<table align="center">
 <tr>
-<td width="50%" align="center">
+<td width="55%" align="center">
 
-<img width="100%"
-src="https://github-readme-stats.vercel.app/api?username=vedikamande&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&custom_title=Stats"
-alt="Vedika GitHub Stats"/>
+<img
+src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vedikamande&theme=tokyonight"
+alt="GitHub Statistics"
+/>
 
 </td>
 
-<td width="50%" align="center">
+<td width="45%" align="center">
 
-<img width="100%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikamande&layout=donut&langs_count=3&hide_border=true&theme=tokyonight&custom_title=Top%20Languages"
-alt="Vedika Top Languages"/>
+<img
+src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vedikamande&theme=tokyonight"
+alt="Most Used Languages"
+/>
 
 </td>
 </tr>
 </table>
 
-<!-- BOTTOM: CONTRIBUTION STREAK -->
+<!-- Bottom: Contribution Streak -->
 
 <p align="center">
   <img width="85%"
   src="https://streak-stats.demolab.com?user=vedikamande&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3&sideLabels=70a5fd&dates=38bdae"
-  alt="Vedika GitHub Contribution Streak"/>
+  alt="GitHub Contribution Streak"/>
 </p>
-
 <!-- CONTRIBUTION SNAKE -->
 
 <p align="center">
