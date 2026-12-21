@@ -39,11 +39,25 @@ technologies:
   - SQLite
   - AWS
 
-github: vedikamande
-linkedin: vedikamande14
+github: https://github.com/vedikamande
+linkedin: https://www.linkedin.com/in/vedikamande14/
 ```
 
 ---
+
+## 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/vedikamande">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vedikamande14/">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</p>
 
 ## 🤝 Connect With Me
 
