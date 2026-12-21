@@ -40,8 +40,9 @@ technologies:
   - SQL
   - SQLite
   - AWS
+github: https://github.com/vedikamande
+LinkedIn: www.linkedin.com/in/vedikamande14
 
-github: vedikamande
 ```
 
 ---
