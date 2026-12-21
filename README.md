@@ -23,23 +23,7 @@ current_focus:
 interests:
   - Web Development
   - Cloud Computing
-  - DevOps
-  - Building Real-World Projects
 
-currently_learning:
-  - Python
-  - React.js
-  - Flask
-  - AWS
-  - Docker
-
-technologies:
-  - Python
-  - React
-  - Flask
-  - SQL
-  - SQLite
-  - AWS
 github: https://github.com/vedikamande
 LinkedIn: www.linkedin.com/in/vedikamande14
 
