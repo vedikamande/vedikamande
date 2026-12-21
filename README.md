@@ -134,18 +134,4 @@ alt="Most Used Languages"
 </tr>
 </table>
 
-<!-- Bottom: Contribution Streak -->
-
-<p align="center">
-  <img width="85%"
-  src="https://streak-stats.demolab.com?user=vedikamande&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3&sideLabels=70a5fd&dates=38bdae"
-  alt="GitHub Contribution Streak"/>
-</p>
-<!-- CONTRIBUTION SNAKE -->
-
-<p align="center">
-  <img
-  src="https://raw.githubusercontent.com/vedikamande/vedikamande/output/github-contribution-grid-snake-dark.svg"
-  alt="GitHub Contribution Snake"/>
-</p>
 
