@@ -124,8 +124,6 @@ github: vedikamande
 
 ---
 
-## 📅 Daily Contribution Activity
-
 <p align="center">
   <img width="100%"
   src="https://github-readme-activity-graph.vercel.app/graph?username=vedikamande&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity"
@@ -133,8 +131,6 @@ github: vedikamande
 </p>
 
 ---
-
-## 🔥 GitHub Contribution Streak
 
 <p align="center">
   <img width="90%"
@@ -144,7 +140,6 @@ github: vedikamande
 
 ---
 
-## 🐍 My Contribution Snake
 
 <p align="center">
   <img
@@ -152,19 +147,5 @@ github: vedikamande
   alt="GitHub Contribution Snake"/>
 </p>
 
----
 
-## 👀 Profile Visitors
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vedikamande&label=Profile%20Views&color=blueviolet&style=flat"
-  alt="Profile Views"/>
-</p>
-
----
-
-<h3 align="center">💜 Keep Learning | Keep Building | Keep Growing</h3>
-
-<p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
-</p>
