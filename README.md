@@ -102,44 +102,45 @@ github: vedikamande
 
 ## 📊 GitHub Analytics
 
-<!-- GitHub Profile Summary -->
+<!-- Top: Profile Details and Contribution Graph -->
 
 <p align="center">
-  <img width="100%"
+  <img width="95%"
   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vedikamande&theme=tokyonight"
-  alt="GitHub Profile Summary"/>
+  alt="GitHub Profile Details"/>
 </p>
 
-<!-- GitHub Stats and Most Used Languages -->
+<!-- Middle: GitHub Stats and Most Used Languages -->
+
+<table align="center">
+<tr>
+<td width="55%" align="center">
+
+<img
+src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vedikamande&theme=tokyonight"
+alt="GitHub Statistics"
+/>
+
+</td>
+
+<td width="45%" align="center">
+
+<img
+src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vedikamande&theme=tokyonight"
+alt="Most Used Languages"
+/>
+
+</td>
+</tr>
+</table>
+
+<!-- Bottom: Contribution Streak -->
 
 <p align="center">
-  <img width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=vedikamande&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
-  alt="GitHub Stats"/>
-
-  <img width="49%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikamande&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-  alt="Most Used Languages"/>
-</p>
-
----
-
-<p align="center">
-  <img width="100%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=vedikamande&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity"
-  alt="GitHub Contribution Activity"/>
-</p>
-
----
-
-<p align="center">
-  <img width="90%"
-  src="https://streak-stats.demolab.com?user=vedikamande&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=70a5fd"
+  <img width="85%"
+  src="https://streak-stats.demolab.com?user=vedikamande&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3&sideLabels=70a5fd&dates=38bdae"
   alt="GitHub Contribution Streak"/>
 </p>
-
----
-
 
 <p align="center">
   <img
