@@ -26,7 +26,7 @@ interests:
 
 github: https://github.com/vedikamande
 LinkedIn: www.linkedin.com/in/vedikamande14
-
+portfolio: https://vedika-portfolio-five.vercel.app/
 ```
 
 ---
