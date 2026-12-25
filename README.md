@@ -30,7 +30,6 @@ LinkedIn: www.linkedin.com/in/vedikamande14
 ```
 
 ---
-
 ## 🤝 Connect With Me
 
 <p align="center">
@@ -40,8 +39,8 @@ LinkedIn: www.linkedin.com/in/vedikamande14
   <a href="https://www.linkedin.com/in/vedikamande14/">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="YOUR_PORTFOLIO_LINK">
-    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
+  <a href="https://vedika-portfolio-five.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
