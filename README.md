@@ -32,7 +32,7 @@ LinkedIn: www.linkedin.com/in/vedikamande14
 ---
 ## 🤝 Connect With Me
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/vedikamande">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
