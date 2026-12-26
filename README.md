@@ -42,6 +42,9 @@ portfolio: https://vedika-portfolio-five.vercel.app/
   <a href="https://vedika-portfolio-five.vercel.app/">
     <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
+  <a href="mailto:vedikamande14@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
